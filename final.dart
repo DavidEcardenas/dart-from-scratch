@@ -80,16 +80,14 @@ void main() {
           var challenge15 = Challenge15();
           challenge15.run();
           break;
-        default:
-          print("Presiona una tecla para continuar...");
-          stdin
-              .readLineSync(); // Esto se usa en lugar de Console.ReadKey() en Dart.
-          menu.MostrarMenu();
-          break;
       }
+      print("\n" + "=" * 50);
+      print("¿Desea ejecutar otro ejercicio?");
+      menu.MostrarMenu();
     } else {
       print(
-          "Opción no válida. Por favor, ingrese un número entre 1 y 15, o 'q' o 'exit' para salir.");
+        "Opción no válida. Por favor, ingrese un número entre 1 y 15, o 'q' o 'exit' para salir.",
+      );
     }
   }
 }
